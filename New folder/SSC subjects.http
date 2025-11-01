@@ -1,0 +1,6 @@
+@SSC_subjects_HostAddress = http://localhost:5100
+
+GET {{SSC_subjects_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
